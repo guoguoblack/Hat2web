@@ -1,5 +1,56 @@
 [
  {
+  "id": "b8bfd359cdd9",
+  "title": "【漫画】「もしかして、うちの夫はADHD？」まとめ読み",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aTWZzU3Q5QmI5eVJvWVlKNmxBdDlqcVJNNG5SbEpXYmZHdXpaZVNkTW5YV2VKNzgwN0JpOFZHckdvY3dCX2h2dS1oVjFZUQ?oc=5",
+  "source": "WEBザテレビジョン",
+  "published": "2027-01-01T04:35:00+00:00",
+  "snippet": "【漫画】「もしかして、うちの夫はADHD？」まとめ読み WEBザテレビジョン",
+  "fetched": "2027-01-01T08:12:03.814575+00:00",
+  "category": "news",
+  "tags": [
+   "ADHD"
+  ],
+  "summary": [],
+  "easy": "",
+  "relevant": true,
+  "ai": false
+ },
+ {
+  "id": "b93302001eea",
+  "title": "ADHDワイの2026振り返り【X編】｜サグ",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFSnJmNG1iRmdxWGQ5ekVOQXowWHlkbjhlTm02dXBRVjExTFg3blM1cVYzY3paV1VlZ2I0?oc=5",
+  "source": "Howl.Link",
+  "published": "2027-01-01T04:30:29+00:00",
+  "snippet": "ADHDワイの2026振り返り【X編】｜サグ Howl.Link",
+  "fetched": "2027-01-01T08:12:03.814611+00:00",
+  "category": "news",
+  "tags": [
+   "ADHD"
+  ],
+  "summary": [],
+  "easy": "",
+  "relevant": true,
+  "ai": false
+ },
+ {
+  "id": "08bd08415517",
+  "title": "特別支援教育のさらなる充実へ～文部科学省初等中等教育局特別支援教育課長 原田 雄一",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zSUhoZFZzNG9ZcWVKaWwzSXFaeE9hajRiRVJrYm9Hd0tXZEREOWt0YmxJT0J1a2VHeDg3Sk0wYzRROHREZ25iMHI0d0dWdnl4cGFUOWRtbTNvT2tyRXc?oc=5",
+  "source": "教育家庭新聞社",
+  "published": "2027-01-01T03:08:53+00:00",
+  "snippet": "特別支援教育のさらなる充実へ～文部科学省初等中等教育局特別支援教育課長 原田 雄一 教育家庭新聞社",
+  "fetched": "2027-01-01T08:12:05.178677+00:00",
+  "category": "policy",
+  "tags": [
+   "特別支援教育"
+  ],
+  "summary": [],
+  "easy": "",
+  "relevant": true,
+  "ai": false
+ },
+ {
   "id": "401d473c2c00",
   "title": "「もうちょいできる」 高校生が発達障害の子にサッカー指導",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05VVh0TXZqdlZVUGlWUkVxQmR5YktuRElHaGVsbzh1dnFGamJwVUxmeXYtcVNwRktfWUpUMFZGUVVBVE5PUi1EbXFXT0RNZ0x5VUhlU0laU0RtV1RhRkJvMDlEbVFPdFA4YVAwNGV3?oc=5",
@@ -155,6 +206,23 @@
   "snippet": "自閉症の診断の有無でどう違う？若者の心の健康と医療の壁 たーとるうぃず",
   "fetched": "2026-12-30T08:12:09.725665+00:00",
   "category": "research",
+  "tags": [
+   "ASD"
+  ],
+  "summary": [],
+  "easy": "",
+  "relevant": true,
+  "ai": false
+ },
+ {
+  "id": "100499fb0a2f",
+  "title": "結婚後に夫のアスペルガー症候群が判明…「毎日が精神的にしんどく」10年の結婚生活を経て離婚を決意した妻が語る孤独",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40SGppcXM5NDJJSnU1UXZDcGZsNzJseEItTDN6T1V2NjVHQVJqV3FrUW4xZnhMZVl6bzU5RGNlblRKdGptY0t2UWtlMGdnbU5EaGRDM1VaM0N4ZlpXVjlDNk1FdFdxa0F5b05jM082QUxYOWxHUTZnSWx5VngtWmc?oc=5",
+  "source": "Yahoo!ニュース",
+  "published": "2026-12-29T23:00:00+00:00",
+  "snippet": "結婚後に夫のアスペルガー症候群が判明…「毎日が精神的にしんどく」10年の結婚生活を経て離婚を決意した妻が語る孤独 Yahoo!ニュース",
+  "fetched": "2027-01-01T08:12:03.357617+00:00",
+  "category": "life",
   "tags": [
    "ASD"
   ],
